@@ -1,0 +1,13 @@
+{
+  "name": "06-registration-form",
+  "version": "1.0.0",
+  "description": "Proyecto 6: Formulario de Registro con Validación Estricta",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

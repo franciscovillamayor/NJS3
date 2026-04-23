@@ -1,0 +1,13 @@
+{
+  "name": "04-attribute-management",
+  "version": "1.0.0",
+  "description": "Proyecto 4: Gestión de Atributos",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "02-navigation-events",
+  "version": "1.0.0",
+  "description": "Proyecto 2: Navegación y Eventos",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

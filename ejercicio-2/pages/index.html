@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navegación y Eventos - Proyecto 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <h1 class="text-center mb-5">Eventos DHTML Interactivos</h1>
+        
+        <div class="row g-4">
+            <!-- Componente 1: Click -->
+            <div class="col-md-4">
+                <div id="comp-click" class="card h-100 event-card text-center p-4">
+                    <h3>Click</h3>
+                    <p>Haz clic para cambiar el fondo</p>
+                </div>
+            </div>
+            <!-- Componente 2: Double Click -->
+            <div class="col-md-4">
+                <div id="comp-dblclick" class="card h-100 event-card text-center p-4">
+                    <h3>Doble Click</h3>
+                    <p>Doble clic para cambiar el fondo</p>
+                </div>
+            </div>
+            <!-- Componente 3: Mouse Enter -->
+            <div class="col-md-4">
+                <div id="comp-mouseenter" class="card h-100 event-card text-center p-4">
+                    <h3>Mouse Enter</h3>
+                    <p>Pasa el mouse para agrandar</p>
+                </div>
+            </div>
+            <!-- Componente 4: Context Menu -->
+            <div class="col-md-6">
+                <div id="comp-contextmenu" class="card h-100 event-card text-center p-4">
+                    <h3>Click Derecho</h3>
+                    <p>Usa el menú contextual para cambiar el texto</p>
+                </div>
+            </div>
+            <!-- Componente 5: Mouse Leave -->
+            <div class="col-md-6">
+                <div id="comp-mouseleave" class="card h-100 event-card text-center p-4">
+                    <h3>Mouse Leave</h3>
+                    <p>Saca el mouse para ver un mensaje</p>
+                    <span id="leave-msg" class="text-muted mt-2">Esperando...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/scripts/main.js"></script>
+</body>
+</html>

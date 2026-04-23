@@ -1,0 +1,13 @@
+{
+  "name": "05-innerhtml-injection",
+  "version": "1.0.0",
+  "description": "Proyecto 5: Inyección con InnerHTML",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

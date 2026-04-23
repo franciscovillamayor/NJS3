@@ -1,0 +1,13 @@
+{
+  "name": "01-dom-manipulation",
+  "version": "1.0.0",
+  "description": "Proyecto 1: Manipulación DOM",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

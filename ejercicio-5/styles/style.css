@@ -1,0 +1,26 @@
+.animate-in {
+    animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#injection-point {
+    min-height: 200px;
+    padding: 20px;
+    background: #e9ecef;
+    border-radius: 20px;
+    border: 2px dashed #ccc;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.btn {
+    border-radius: 10px;
+}

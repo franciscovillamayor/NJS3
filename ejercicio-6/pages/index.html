@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Completo - Proyecto 6</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <div class="card shadow p-4 mb-4 border-0 rounded-4">
+                    <h2 class="text-center mb-4 fw-bold text-primary">Formulario de Registro</h2>
+                    <form id="registration-form" novalidate>
+                        
+                        <!-- Nombre (Texto) -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Nombre Completo</label>
+                            <input type="text" id="name" class="form-control shadow-sm" placeholder="Tu nombre aquí">
+                            <div class="invalid-feedback">Nombre incorrecto</div>
+                        </div>
+
+                        <!-- Email (Email) -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Correo Electrónico</label>
+                            <input type="email" id="email" class="form-control shadow-sm" placeholder="usuario@ejemplo.com">
+                            <div class="invalid-feedback">Email incorrecto</div>
+                        </div>
+
+                        <!-- Edad (Número) -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Edad</label>
+                            <input type="number" id="age" class="form-control shadow-sm" placeholder="Ingresa tu edad aqui" min="18" max="100">
+                            <div class="invalid-feedback">Edad incorrecta</div>
+                        </div>
+
+                        <!-- Género (Radio) -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold d-block">Género</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" value="Masculino">
+                                <label class="form-check-label">Masculino</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" value="Femenino">
+                                <label class="form-check-label">Femenino</label>
+                            </div>
+                            <div id="gender-error" class="text-danger small mt-1 d-none">Género incorrecto</div>
+                        </div>
+
+                        <!-- País (Select) -->
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">País</label>
+                            <select id="country" class="form-select shadow-sm">
+                                <option value="">Selecciona tu país...</option>
+                                <option value="Argentina">Argentina</option>
+                                <option value="México">México</option>
+                                <option value="España">España</option>
+                                <option value="Chile">Chile</option>
+                            </select>
+                            <div class="invalid-feedback">País incorrecto</div>
+                        </div>
+
+                        <!-- Términos (Checkbox) -->
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" id="terms" class="form-check-input">
+                            <label class="form-check-label small text-muted">Acepto el procesamiento de mis datos</label>
+                            <div class="invalid-feedback">Debes aceptar los términos</div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2 fw-bold text-uppercase shadow">Registrar Usuario</button>
+                    </form>
+                </div>
+
+                <!-- Resultado Dinámico -->
+                <div id="result-container" class="d-none animate-in">
+                    <div class="card border-0 shadow-lg overflow-hidden rounded-4">
+                        <div class="card-header bg-success text-white py-3 text-center">
+                            <h4 class="card-title mb-0">¡Registro Exitoso!</h4>
+                        </div>
+                        <div class="card-body bg-white p-4">
+                            <div id="display-data" class="row g-3">
+                                <!-- Datos inyectados aquí -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/scripts/main.js"></script>
+</body>
+</html>

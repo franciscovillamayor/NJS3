@@ -1,0 +1,22 @@
+.explorer-card {
+    cursor: pointer;
+    background-color: white;
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+}
+
+.explorer-card h3 {
+    color: #333;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.list-group-item {
+    font-size: 0.9rem;
+}
+
+#info-panel {
+    border-radius: 15px;
+    background-color: rgba(209, 236, 241, 0.95);
+    backdrop-filter: blur(5px);
+}
